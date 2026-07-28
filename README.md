@@ -92,6 +92,6 @@ The experimental data for this work has been uploaded to Hugging Face and will b
 ## 3.Additional Experiments
 ### 3.1 Proposed method vs A\* (Referred to as A\*-USPP in the paper)
 proposed method（Dynamically adjust its own actions based on local observations and the behavior of other UAVs）![10](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/10.gif?raw=true)
-A\*-USPP（Requires pre-planned paths and cannot adjust in real-time）
+A*-USPP（Requires pre-planned paths and cannot adjust in real-time）
 ![11](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/11.gif?raw=true)
 ### 3.2 Visualization of experimental results for different destinations
