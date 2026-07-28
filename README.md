@@ -85,6 +85,7 @@ The experimental data for this work has been uploaded to Hugging Face and will b
 ![06](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/06.png?raw=true)
 ### 2.6 Comparison of training and running time for different methods
 > Those marked with an asterisk (\*) indicate the use of our proposed method to address the lack of foresight caused by local observations.
+<br />
 ![07](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/07.png?raw=true)
 ## 3.Additional Experiments
 ### 3.1 Proposed method vs A\* (Referred to as A\*-USPP in the paper)
