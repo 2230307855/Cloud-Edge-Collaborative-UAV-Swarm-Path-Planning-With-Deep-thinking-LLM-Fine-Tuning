@@ -57,19 +57,19 @@ The experimental data for this work has been uploaded to Hugging Face and will b
 ## 2.Experimental Results
 **==The swarm intelligence path planning performance of our proposed method under different scene sizes (LLaMA 3.2-3B-4bit)==**
 - Scene size: 20m × 20m
-![20m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_20%C3%9720.gif?raw=true)
+  ![20m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_20%C3%9720.gif?raw=true)
 - Scene size: 40m × 40m
-![40m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_40%C3%9740.gif?raw=true)
+  ![40m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_40%C3%9740.gif?raw=true)
 - Scene size: 60m × 60m
-![60m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_60%C3%9760.gif?raw=true)
+  ![60m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_60%C3%9760.gif?raw=true)
 - Scene size: 80m × 80m
-![80m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_80%C3%9780.gif?raw=true)
+  ![80m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_80%C3%9780.gif?raw=true)
 - Scene size: 100m × 100m
-![100m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_100%C3%97100.gif?raw=true)
-**==Visual Comparison of different Methods==**
-![08](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/08.gif?raw=true)
-**==Training curve==**
-![09](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/09.png?raw=true)
+  ![100m](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/change_scene_size_res/size_100%C3%97100.gif?raw=true)
+  **==Visual Comparison of different Methods==**
+  ![08](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/08.gif?raw=true)
+  **==Training curve==**
+  ![09](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/09.png?raw=true)
 ### 2.1 The comparison of path planning performance of LLM models
 #### 2.1.1 The comparison of path planning performance of different LLMs
 ![01](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/res/LLM_compare/01.png?raw=true)
@@ -85,12 +85,13 @@ The experimental data for this work has been uploaded to Hugging Face and will b
 ![06](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/06.png?raw=true)
 ### 2.6 Comparison of training and running time for different methods
 > Those marked with an asterisk (\*) indicate the use of our proposed method to address the lack of foresight caused by local observations.
-<br />
+>
+> <br />
 ![07](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/07.png?raw=true)
+
 ## 3.Additional Experiments
 ### 3.1 Proposed method vs A\* (Referred to as A\*-USPP in the paper)
-proposed method
-!\[10]\(https\://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown\_files/figure/different\_methods/10.gif?raw=true)
-A\*-USPP
-!\[11]\(https\://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown\_files/figure/different\_methods/11.gif?raw=true)
+proposed method（Dynamically adjust its own actions based on local observations and the behavior of other UAVs）![10](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/10.gif?raw=true)
+A\*-USPP（Requires pre-planned paths and cannot adjust in real-time）
+![11](https://github.com/2230307855/LLMs-in-swarm-intelligence/blob/main/markdown_files/figure/different_methods/11.gif?raw=true)
 ### 3.2 Visualization of experimental results for different destinations
