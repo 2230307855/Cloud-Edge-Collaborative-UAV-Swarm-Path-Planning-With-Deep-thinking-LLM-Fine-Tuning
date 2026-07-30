@@ -82,3 +82,8 @@ A\*-USPP（Requires pre-planned paths and cannot adjust in real-time）
 
 ### 3.2 Visualization of experimental results for different destinations
 
+|    ![(0.5,0.5)](https://raw.githubusercontent.com/2230307855/LLMs-in-swarm-intelligence/main/markdown_files/figure/different_destinations/\(0.5%2C%200.5\).gif "(0.5,0.5)")    | ![(0.5,19.5)](https://raw.githubusercontent.com/2230307855/LLMs-in-swarm-intelligence/main/markdown_files/figure/different_destinations/\(0.5%2C%2019.5\).gif "(0.5,19.5)") | ![(19.5,0.5)](https://raw.githubusercontent.com/2230307855/LLMs-in-swarm-intelligence/main/markdown_files/figure/different_destinations/\(19.5%2C%200.5\).gif "(19.5,0.5)") |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| ![(19.5,19.5)](https://raw.githubusercontent.com/2230307855/LLMs-in-swarm-intelligence/main/markdown_files/figure/different_destinations/\(19.5%2C%2019.5\).gif "(19.5,19.5)") |   ![(9.5,9.5)](https://raw.githubusercontent.com/2230307855/LLMs-in-swarm-intelligence/main/markdown_files/figure/different_destinations/\(9.5%2C%209.5\).gif "(9.5,9.5)")  |                                                                                    <br />                                                                                   |
+
+#### 3.3 
